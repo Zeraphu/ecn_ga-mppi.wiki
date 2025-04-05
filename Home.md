@@ -1,5 +1,10 @@
 # Welcome to the ecn_ga-mppi wiki!
 
+## Useful links:
+1. Prof. Olivier's website: https://pagesperso.ls2n.fr/~kermorgant-o/index.html
+2. Project description: https://uncloud.univ-nantes.fr/index.php/s/TcQTQTr7ZRTkbkE?dir=undefined&openfile=1980322615
+3. Project report: https://www.overleaf.com/5983385661fqnsfjywqcry#695120
+
 ## Autodiff 
 * Intro: https://arxiv.org/pdf/1911.12604
 * Some more intro: https://michaelspieler.com/post/eigen-autodiff/
